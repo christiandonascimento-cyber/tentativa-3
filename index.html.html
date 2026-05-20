@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <link rel="stylesheet" href="estilo.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina inicial</title>
+</head>
+<body>
+    <div class="container">
+    <h1>Boas vindas!</h1>
+    <p>Aprendendo a personalisar páginas usando JavaScript!</p>
+    <div class="saudação" id="mensagemSaudação">Obrigado Angelo</div>
+    <button onclick="mudarNome()">personalisar mensagem</button>
+    <p id="mensagem"></p>
+    <div>
+    <script> function mudarNome(){
+            let mensagem ="VOCÊ É BRABO!";
+            document.getElementById("mensagem").textContent = mensagem
+        }</script>
+</body>
+</html>
